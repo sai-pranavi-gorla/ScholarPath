@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deadline Tracker</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dashboard-body">
+
+    <div class="sidebar">
+        <h2>ScholarPath</h2>
+
+        <a href="dashboard.html">🏠 Dashboard</a>
+        <a href="scholarships.html">🎓 Scholarships</a>
+        <a href="eligibility.html">✅ Eligibility Checker</a>
+        <a href="saved.html">💾 Saved Scholarships</a>
+        <a href="tracker.html" class="active">⏰ Deadline Tracker</a>
+        <a href="about.html">ℹ️ About</a>
+    </div>
+
+    <div class="main-content">
+        <h1>Deadline Tracker</h1>
+
+        <div class="tracker-grid">
+            <div class="tracker-card">
+                <h3>NSP Scholarship</h3>
+                <p>Status: <span id="status1">Pending</span></p>
+
+                <button onclick="updateStatus('status1','Applied')" class="apply-btn">
+                    Applied
+                </button>
+
+                <button onclick="updateStatus('status1','Deadline Soon')" class="warning-btn">
+                    Deadline Soon
+                </button>
+            </div>
+
+            <div class="tracker-card">
+                <h3>AICTE Pragati Scholarship</h3>
+                <p>Status: <span id="status2">Pending</span></p>
+
+                <button onclick="updateStatus('status2','Applied')" class="apply-btn">
+                    Applied
+                </button>
+
+                <button onclick="updateStatus('status2','Deadline Soon')" class="warning-btn">
+                    Deadline Soon
+                </button>
+            </div>
+
+            <div class="tracker-card">
+                <h3>UGC Scholarship</h3>
+                <p>Status: <span id="status3">Pending</span></p>
+
+                <button onclick="updateStatus('status3','Applied')" class="apply-btn">
+                    Applied
+                </button>
+
+                <button onclick="updateStatus('status3','Deadline Soon')" class="warning-btn">
+                    Deadline Soon
+                </button>
+            </div>
+        </div>
+    </div>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>

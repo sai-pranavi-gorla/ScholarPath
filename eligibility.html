@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eligibility Checker</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="dashboard-body">
+
+    <div class="sidebar">
+        <h2>ScholarPath</h2>
+
+        <a href="dashboard.html">🏠 Dashboard</a>
+        <a href="scholarships.html">🎓 Scholarships</a>
+        <a href="eligibility.html" class="active">✅ Eligibility Checker</a>
+        <a href="saved.html">💾 Saved Scholarships</a>
+        <a href="tracker.html">⏰ Deadline Tracker</a>
+        <a href="about.html">ℹ️ About</a>
+    </div>
+
+    <div class="main-content">
+        <h1>Eligibility Checker</h1>
+
+        <div class="form-box">
+
+            <select id="degree">
+                <option value="">Select Degree</option>
+                <option value="engineering">Engineering</option>
+                <option value="btech">BTech</option>
+                <option value="bsc">BSc</option>
+            </select>
+
+            <select id="gender">
+                <option value="">Select Gender</option>
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+            </select>
+
+            <input type="number" id="marks" placeholder="Enter Marks Percentage">
+
+            <select id="category">
+                <option value="">Select Category</option>
+                <option value="general">General</option>
+                <option value="obc">OBC</option>
+                <option value="sc">SC</option>
+                <option value="st">ST</option>
+            </select>
+
+            <input type="number" id="income" placeholder="Enter Family Income">
+
+            <button onclick="checkEligibility()">Check Eligibility</button>
+
+            <div id="result"></div>
+
+        </div>
+    </div>
+
+    <script src="js/eligibility.js"></script>
+
+</body>
+</html>
